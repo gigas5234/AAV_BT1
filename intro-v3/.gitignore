@@ -1,0 +1,5 @@
+out/
+audio/samples/
+__pycache__/
+*.blend1
+*_test.wav

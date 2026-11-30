@@ -1,6 +1,21 @@
 import { useEffect, useRef, useState } from 'react'
-import heroImg from '../assets/aav-hero.webp'
-import heroVid from '../assets/aav-hero.mp4'
+import heroImg from '../assets/aav-intro-v3-poster.webp'
+import heroVid from '../assets/aav-intro-v3-muted.mp4'
+
+// The intro is v3 "ROYAL WORKSHOP" (source: intro-v3/). Earlier intros can still
+// be compared locally — dev builds only, loaded by path so production never ships them:
+//   http://localhost:5173/?intro=v1   the original hero clip
+//   http://localhost:5173/?intro=v2   "BUILDING AAV"
+const PREVIEW = import.meta.env.DEV ? new URLSearchParams(window.location.search).get('intro') : null
+const ALT: Record<string, [string, string]> = {
+  v1: ['/src/assets/aav-hero.webp', '/src/assets/aav-hero.mp4'],
+  v2: ['/src/assets/aav-intro-v2-poster.webp', '/src/assets/aav-intro-v2.mp4'],
+}
+const OLD = !!(PREVIEW && ALT[PREVIEW])
+const [STILL, CLIP] = OLD ? ALT[PREVIEW!] : [heroImg, heroVid]
+// v3's Start button is made like its KINGDOM 1974 plaque (navy enamel in a gold frame);
+// the old previews keep the flat gold plate they were designed with.
+const ROYAL = !OLD
 
 /** Gold motes: lane (%), size (px), fall time (s), start offset (s), sideways drift (px). */
 const MOTES = [
@@ -61,17 +76,17 @@ export default function MainLanding({ onStart }: { onStart: () => void }) {
        * so it lands on exactly the same rectangle as the still.
        */}
       <img
-        src={heroImg}
+        src={STILL}
         alt=""
         aria-hidden="true"
         className="absolute inset-0 h-full w-full scale-125 object-cover blur-2xl brightness-[0.62] saturate-125"
       />
-      <img src={heroImg} alt="" className="absolute inset-0 h-full w-full object-contain" />
+      <img src={STILL} alt="" className="absolute inset-0 h-full w-full object-contain" />
 
       {intro && (
         <video
           ref={vid}
-          src={heroVid}
+          src={CLIP}
           autoPlay
           muted
           playsInline
@@ -102,6 +117,18 @@ export default function MainLanding({ onStart }: { onStart: () => void }) {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 h-2/5 bg-gradient-to-t from-[#0b1220] via-[#0b1220]/35 to-transparent" />
 
       <div className="absolute inset-x-0 bottom-[14%] flex flex-col items-center px-8">
+        {ROYAL ? (
+          <button
+            onClick={onStart}
+            className="cta-royal w-[74%] overflow-hidden transition-transform duration-150 hover:brightness-110 active:scale-95"
+          >
+            <span className="cta-royal-field">
+              <i className="cta-royal-gem" aria-hidden="true" />
+              <span className="cta-royal-label">Start</span>
+              <i className="cta-royal-gem" aria-hidden="true" />
+            </span>
+          </button>
+        ) : (
         <button
           onClick={onStart}
           className="cta-gold cta-shine relative w-[74%] overflow-hidden rounded-2xl py-4 ring-[3px] ring-black/20 transition-transform duration-150 hover:brightness-105 active:scale-95"
@@ -113,6 +140,7 @@ export default function MainLanding({ onStart }: { onStart: () => void }) {
             </svg>
           </span>
         </button>
+        )}
       </div>
 
       {/* Which kingdom this app is written for — same line as the credit, pinned left. */}

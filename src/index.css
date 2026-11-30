@@ -130,6 +130,92 @@ body {
   }
 }
 
+/*
+ * Royal Start button for the v3 intro (ROYAL WORKSHOP). It is built like the
+ * KINGDOM 1974 plaque in the film: a navy enamel field in an antique-gold
+ * frame, four bolts, and raised gold Palatino capitals. The flat bright amber
+ * of .cta-gold read as a cartoon sticker on top of the painted 3D scene.
+ */
+.cta-royal {
+  position: relative;
+  padding: 3px; /* the gold frame */
+  border-radius: 12px;
+  background: linear-gradient(180deg, #f6dc94 0%, #c9952f 26%, #8a5a14 52%, #d6a645 76%, #6e4510 100%);
+  animation: royalGlow 3.2s ease-in-out infinite;
+}
+.cta-royal-field {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-radius: 9px;
+  padding: 15px 0 14px;
+  /* enamel: deep navy with a soft top light and a faint mottled glaze */
+  background: radial-gradient(120% 140% at 50% -20%, rgba(120, 150, 230, 0.35) 0%, rgba(120, 150, 230, 0) 55%),
+    radial-gradient(60% 90% at 18% 70%, rgba(255, 255, 255, 0.05), transparent 70%),
+    radial-gradient(50% 80% at 82% 30%, rgba(0, 0, 0, 0.18), transparent 70%),
+    linear-gradient(180deg, #2c4486 0%, #1d2f66 48%, #142350 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 226, 150, 0.55), inset 0 0 0 3px rgba(20, 28, 60, 0.9),
+    inset 0 2px 0 3px rgba(255, 255, 255, 0.08), inset 0 -8px 16px rgba(5, 10, 30, 0.55);
+}
+/* the four bolts, like the plaque's brackets */
+.cta-royal-field::before {
+  content: '';
+  position: absolute;
+  inset: 7px 9px;
+  pointer-events: none;
+  background: radial-gradient(circle at 30% 30%, #fff2c4 0%, #d9a845 35%, #6b430e 75%, transparent 80%) left top / 7px 7px
+      no-repeat,
+    radial-gradient(circle at 30% 30%, #fff2c4 0%, #d9a845 35%, #6b430e 75%, transparent 80%) right top / 7px 7px no-repeat,
+    radial-gradient(circle at 30% 30%, #fff2c4 0%, #d9a845 35%, #6b430e 75%, transparent 80%) left bottom / 7px 7px
+      no-repeat,
+    radial-gradient(circle at 30% 30%, #fff2c4 0%, #d9a845 35%, #6b430e 75%, transparent 80%) right bottom / 7px 7px
+      no-repeat;
+}
+/* raised gold capitals */
+.cta-royal-label {
+  font-family: 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, 'Times New Roman', serif;
+  font-weight: 700;
+  font-size: 21px;
+  letter-spacing: 0.22em;
+  margin-right: -0.22em; /* letter-spacing adds a trailing gap; keep the word centred */
+  text-transform: uppercase;
+  background: linear-gradient(180deg, #fff3c8 0%, #f2cd6c 40%, #c58d26 70%, #f0c763 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1.5px 0 rgba(6, 10, 30, 0.95)) drop-shadow(0 0 6px rgba(255, 205, 100, 0.25));
+}
+/* small gold lozenges either side of the word, like the banner dots */
+.cta-royal-gem {
+  width: 7px;
+  height: 7px;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, #fff0bf, #d39b33 55%, #7a4d10);
+  box-shadow: 0 0 6px rgba(255, 205, 100, 0.45);
+}
+/* a slow, soft sheen over the whole plate, warmer and quieter than .cta-shine */
+.cta-royal::after {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 38%;
+  border-radius: 12px;
+  background: linear-gradient(100deg, transparent, rgba(255, 236, 180, 0.38), transparent);
+  animation: ctaShine 4.6s cubic-bezier(0.4, 0, 0.3, 1) infinite;
+  pointer-events: none;
+}
+@keyframes royalGlow {
+  0%,
+  100% {
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(40, 24, 0, 0.7), 0 0 14px 1px rgba(255, 196, 90, 0.18);
+  }
+  50% {
+    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(40, 24, 0, 0.7), 0 0 26px 5px rgba(255, 196, 90, 0.34);
+  }
+}
+
 /* List items cascade up from the bottom (fast stagger) */
 @keyframes riseIn {
   from {
@@ -242,6 +328,8 @@ body {
   [style*='neonGlow'],
   .cta-gold,
   .cta-shine::after,
+  .cta-royal,
+  .cta-royal::after,
   .gold-fall i,
   .rise,
   .tabfade,
