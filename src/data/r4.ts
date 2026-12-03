@@ -631,35 +631,37 @@ export function changeCount(saved: R4Data, draft: R4Data) {
 }
 
 // ── copy for chat ────────────────────────────────────────────────────────────
-export const TRACK_TEXT: Record<Lang, Record<Exclude<TrackId, 'all'>, string>> = {
-  en: { register: 'Registration', battle: 'Battle' },
-  ko: { register: '등록', battle: '전투' },
-  es: { register: 'Inscripción', battle: 'Batalla' },
-}
-const COPY_TEXT: Record<Lang, { title: string; none: string } & Record<Role, string>> = {
-  en: { title: '[AAV R4 Event Management]', none: 'Unassigned', main: 'Main', sub: 'Sub' },
-  ko: { title: '[AAV 관리자 목록 · 이벤트 담당]', none: '미배정', main: '메인', sub: '서브' },
-  es: { title: '[AAV Gestión de R4 · Eventos]', none: 'Sin asignar', main: 'Principal', sub: 'Suplente' },
+/** Chat copy is kept short: in-game chat cuts long messages. `head` explains the M/S abbreviations once. */
+const COPY_TEXT: Record<Lang, { head: string; open: string; main: string; sub: string; track: Record<Exclude<TrackId, 'all'>, string> }> = {
+  en: { head: '[AAV R4] M=Main S=Sub', open: 'Open', main: 'M', sub: 'S', track: { register: 'Reg', battle: 'Bat' } },
+  ko: { head: '[AAV R4 담당] 메=메인 서=서브', open: '미배정', main: '메', sub: '서', track: { register: '등록', battle: '전투' } },
+  es: { head: '[AAV R4] P=Principal S=Suplente', open: 'Sin asignar', main: 'P', sub: 'S', track: { register: 'Ins', battle: 'Bat' } },
 }
 
 /**
- * One line per track of each active duty, from SAVED data only:
- * `BT1 — Main A · Sub B, C` / `L1 Registration — Unassigned`.
- * Staff notes are never included.
+ * Short chat text from SAVED data only — one line per assigned track
+ * (`BT1: M Alpha / S Bravo, Charlie`), then every unassigned track on one
+ * `Open:` line. Staff notes are never included.
  */
 export function copyText(d: R4Data, lang: Lang) {
   const c = COPY_TEXT[lang]
-  const lines = activeDuties(d).flatMap((x) =>
-    tracksOf(x).map((t) => {
-      const head = t === 'all' ? x.code : `${x.code} ${TRACK_TEXT[lang][t]}`
+  const lines: string[] = []
+  const open: string[] = []
+  for (const x of activeDuties(d))
+    for (const t of tracksOf(x)) {
+      const head = t === 'all' ? x.code : `${x.code} ${c.track[t]}`
       const main = mainOf(d, x.id, t)
       const subs = subsOf(d, x.id, t)
-      const parts = [main ? `${c.main} ${main.nickname}` : c.none]
+      if (!main && !subs.length) {
+        open.push(head)
+        continue
+      }
+      const parts = [`${c.main} ${main ? main.nickname : '-'}`]
       if (subs.length) parts.push(`${c.sub} ${subs.map((m) => m.nickname).join(', ')}`)
-      return `${head} — ${parts.join(' · ')}`
-    }),
-  )
-  return [c.title, ...lines].join('\n')
+      lines.push(`${head}: ${parts.join(' / ')}`)
+    }
+  if (open.length) lines.push(`${c.open}: ${open.join(', ')}`)
+  return [c.head, ...lines].join('\n')
 }
 
 /** What anyone without edit rights may see: no staff notes. */
