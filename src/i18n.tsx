@@ -219,7 +219,6 @@ const STR: Record<string, Entry> = {
   'r4.copyEn': { en: 'Copy in English', ko: '영문으로 복사', es: 'Copiar en inglés' },
   'r4.copied': { en: 'Copied ✓', ko: '복사됨 ✓', es: 'Copiado ✓' },
   'r4.copyFail': { en: 'Couldn’t copy — select and copy by hand', ko: '복사에 실패했습니다 — 직접 선택해 복사하세요', es: 'No se pudo copiar — cópialo a mano' },
-  'r4.copyNote': { en: 'Copies the saved list (staff notes are never included).', ko: '저장된 명단을 복사합니다 (전달사항은 포함되지 않음).', es: 'Copia la lista guardada (nunca incluye avisos del equipo).' },
   'r4.shareLink': { en: 'Copy page link', ko: '페이지 링크 복사', es: 'Copiar enlace' },
   'r4.edit': { en: 'Edit', ko: '편집', es: 'Editar' },
   'r4.cancel': { en: 'Cancel', ko: '취소', es: 'Cancelar' },
@@ -277,7 +276,6 @@ const STR: Record<string, Entry> = {
   'r4.storage.off': { en: 'Assignments haven’t been published yet. They will show here once the staff save them.', ko: '아직 게시된 배정이 없습니다. 운영진이 저장하면 여기에 표시됩니다.', es: 'Aún no se han publicado asignaciones. Aparecerán aquí cuando el staff las guarde.' },
   'r4.loading': { en: 'Loading…', ko: '불러오는 중…', es: 'Cargando…' },
   'r4.loadFail': { en: 'Couldn’t load the assignments.', ko: '배정 정보를 불러오지 못했습니다.', es: 'No se pudieron cargar las asignaciones.' },
-  'r4.updated': { en: 'Last saved {time}', ko: '마지막 저장 {time}', es: 'Guardado {time}' },
   // bottom-bar section labels
   'sec.overview': { en: 'Overview', ko: '개요', es: 'Resumen' },
   'sec.lineup': { en: 'Lineup', ko: '배치', es: 'Alineación' },

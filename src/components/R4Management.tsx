@@ -462,10 +462,6 @@ export default function R4Management({ onDirtyChange }: { onDirtyChange?: (dirty
     setFlash(ok ? t('r4.copied') : t('r4.copyFail'))
   }
 
-  const updated = saved?.updatedAt
-    ? new Date(saved.updatedAt).toLocaleString(lang === 'ko' ? 'ko-KR' : lang === 'es' ? 'es-ES' : 'en-US', { dateStyle: 'medium', timeStyle: 'short' })
-    : null
-
   const sheetDuty = openDuty ? data.duties.find((d) => d.id === openDuty && d.isActive) : undefined
   const pickDuty = picker ? data.duties.find((d) => d.id === picker.dutyId) : undefined
   const sheetIndex = sheetDuty ? duties.findIndex((d) => d.id === sheetDuty.id) : -1
@@ -714,8 +710,6 @@ export default function R4Management({ onDirtyChange }: { onDirtyChange?: (dirty
               {t('r4.shareLink')}
             </button>
           </div>
-          <p className="mt-2 text-[11px] text-slate-500">{t('r4.copyNote')}</p>
-          {updated && <p className="mt-1 text-[11px] text-slate-500">{t('r4.updated', { time: updated })}</p>}
         </section>
       )}
 
