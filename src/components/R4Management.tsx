@@ -534,10 +534,6 @@ export default function R4Management({ onDirtyChange }: { onDirtyChange?: (dirty
               <p className={`text-[15px] font-bold leading-none ${k.unassigned ? 'text-amber-300' : 'text-slate-300'}`}>{k.unassigned}</p>
               <p className="mt-1 text-[10px] text-slate-400">{t('r4.kpi.unassigned')}</p>
             </div>
-            <div className="rounded-lg bg-white/[0.06] px-2.5 py-1.5">
-              <p className="text-[15px] font-bold leading-none text-white">{k.r4}</p>
-              <p className="mt-1 text-[10px] text-slate-400">{t('r4.kpi.r4')}</p>
-            </div>
           </div>
         </div>
         <div
@@ -550,6 +546,41 @@ export default function R4Management({ onDirtyChange }: { onDirtyChange?: (dirty
         >
           <div className="h-full rounded-full bg-gradient-to-r from-amber-500 to-amber-300 transition-all duration-300" style={{ width: `${k.pct}%` }} />
         </div>
+
+        {/* R4 at a glance — tap for the R4 view */}
+        <button onClick={() => setView('r4')} className="group mt-3 block w-full border-t border-white/[0.07] pt-2.5 text-left">
+          <span className="flex items-center gap-1.5 text-[11.5px] text-slate-400">
+            {t('r4.kpi.r4')} <b className="font-mono font-semibold text-slate-200">{members.length}</b>
+            <span className="ml-auto flex items-center gap-2.5 text-[10.5px]">
+              <span className="inline-flex items-center gap-1">
+                <span className="h-1.5 w-1.5 rounded-full" style={{ background: ROLE_STYLE.main.dot }} aria-hidden="true" />
+                {t('r4.role.main')}
+              </span>
+              <span className="inline-flex items-center gap-1">
+                <span className="h-1.5 w-1.5 rounded-full" style={{ background: ROLE_STYLE.sub.dot }} aria-hidden="true" />
+                {t('r4.role.sub')}
+              </span>
+              <Chevron dir="right" className="h-3.5 w-3.5 text-slate-600 group-hover:text-slate-300" />
+            </span>
+          </span>
+          {members.length ? (
+            <span className="mt-2 flex flex-wrap gap-1.5">
+              {sortWorkloads(workloads(data), 'name').map((w) => (
+                <span key={w.member.id} className="inline-flex max-w-full items-center gap-1.5 rounded-full bg-white/[0.06] py-0.5 pl-0.5 pr-2 ring-1 ring-white/[0.08]">
+                  <Avatar name={w.member.nickname} size="xs" />
+                  <span className="min-w-0 truncate text-[12px] font-semibold text-slate-100">{w.member.nickname}</span>
+                  <span className="shrink-0 font-mono text-[10.5px] font-bold">
+                    <span className={w.main ? ROLE_STYLE.main.text : 'text-slate-600'}>{w.main}</span>
+                    <span className="text-slate-600">/</span>
+                    <span className={w.sub ? ROLE_STYLE.sub.text : 'text-slate-600'}>{w.sub}</span>
+                  </span>
+                </span>
+              ))}
+            </span>
+          ) : (
+            <span className="mt-1.5 block text-[12px] text-slate-500">{t('r4.noMembers')}</span>
+          )}
+        </button>
       </div>
 
       {editing && (
