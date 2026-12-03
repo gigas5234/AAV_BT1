@@ -323,6 +323,16 @@ body {
   animation: winnerGlow 2.4s ease-in-out infinite;
 }
 
+/* wrong PIN: the dots shake */
+@keyframes pinShake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-7px); }
+  40%, 80% { transform: translateX(7px); }
+}
+.pinshake {
+  animation: pinShake 0.36s ease-in-out;
+}
+
 @media (prefers-reduced-motion: reduce) {
   [style*='ctaPulse'],
   [style*='neonGlow'],
@@ -337,7 +347,8 @@ body {
   .evententer,
   .popin,
   .crown,
-  .winner-glow {
+  .winner-glow,
+  .pinshake {
     animation: none !important;
   }
 }

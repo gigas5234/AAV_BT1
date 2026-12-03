@@ -1,5 +1,5 @@
-import { useEffect, useState } from 'react'
-import { LangProvider, type Lang } from './i18n'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import { LangProvider, translate, type Lang } from './i18n'
 import { loadLang, saveLang } from './langStore'
 import { BEARTRAP_ACCENT, BEARTRAP_SECTIONS, SHOW_BEAR_DISCUSSION, eventMeta, type BearSection, type EventId, type Screen } from './events'
 import MainLanding from './components/MainLanding'
@@ -13,13 +13,22 @@ import DeployTab from './components/DeployTab'
 import BearDiscussion from './components/BearDiscussion'
 import PromoPage from './components/PromoPage'
 import { PROMO_PATH, promoLive } from './data/promo'
+import R4Management from './components/R4Management'
 
 /** A shared `/event` link opens the event page directly, skipping the landing. */
 const atPromo = () => location.pathname.replace(/\/+$/, '') === PROMO_PATH
+/** `/management` (R4 Management) is shared among staff the same way. */
+const R4_PATH = '/management'
+const atR4 = () => location.pathname.replace(/\/+$/, '') === R4_PATH
 
 export default function App() {
-  const [started, setStarted] = useState(() => atPromo() && promoLive())
-  const [screen, setScreen] = useState<Screen>(() => (atPromo() && promoLive() ? 'promo' : 'home'))
+  const [started, setStarted] = useState(() => atR4() || (atPromo() && promoLive()))
+  const [screen, setScreen] = useState<Screen>(() => (atR4() ? 'r4' : atPromo() && promoLive() ? 'promo' : 'home'))
+  // unsaved R4 edits — leaving the page asks first
+  const r4Dirty = useRef(false)
+  const setR4Dirty = useCallback((d: boolean) => {
+    r4Dirty.current = d
+  }, [])
   const [tab, setTab] = useState<BearSection>(BEARTRAP_SECTIONS[0])
   const [eventSection, setEventSection] = useState<string>('overview')
   const [lang, setLangState] = useState<Lang>(loadLang)
@@ -33,10 +42,21 @@ export default function App() {
   useEffect(() => {
     if (atPromo() && !promoLive()) history.replaceState(null, '', '/')
     const onPop = () => {
-      if (atPromo() && promoLive()) {
+      // back/forward away from R4 with unsaved edits: ask, and stay if declined
+      if (r4Dirty.current && !atR4()) {
+        if (!window.confirm(translate(loadLang(), 'r4.leave'))) {
+          history.pushState(null, '', R4_PATH)
+          return
+        }
+        r4Dirty.current = false
+      }
+      if (atR4()) {
+        setStarted(true)
+        setScreen('r4')
+      } else if (atPromo() && promoLive()) {
         setStarted(true)
         setScreen('promo')
-      } else setScreen((s) => (s === 'promo' ? 'home' : s))
+      } else setScreen((s) => (s === 'promo' || s === 'r4' ? 'home' : s))
     }
     window.addEventListener('popstate', onPop)
     return () => window.removeEventListener('popstate', onPop)
@@ -47,6 +67,16 @@ export default function App() {
   }
   const leavePromo = () => {
     if (atPromo()) history.pushState(null, '', '/')
+    setScreen('home')
+  }
+  const openR4 = () => {
+    if (!atR4()) history.pushState(null, '', R4_PATH)
+    setScreen('r4')
+  }
+  const leaveR4 = () => {
+    if (r4Dirty.current && !window.confirm(translate(lang, 'r4.leave'))) return
+    r4Dirty.current = false
+    if (atR4()) history.pushState(null, '', '/')
     setScreen('home')
   }
 
@@ -93,12 +123,26 @@ export default function App() {
             onDeploy={() => setScreen('deploy')}
             onPromo={openPromo}
             onOpenEvent={openEvent}
+            onR4={openR4}
           />
         </div>
       </LangProvider>
     )
 
   const goHome = () => setScreen('home')
+
+  // R4 Management — staff duty assignments (/management)
+  if (screen === 'r4')
+    return (
+      <LangProvider lang={lang}>
+        <div key="r4" className="evententer relative mx-auto flex h-[100dvh] max-w-[480px] flex-col bg-[#0b1220] md:max-w-[880px]">
+          <main className="no-scrollbar flex-1 overflow-y-auto">
+            <R4Management onDirtyChange={setR4Dirty} />
+          </main>
+          <EventBottomBar items={[]} active="" accent={BEARTRAP_ACCENT} onSelect={() => {}} onHome={leaveR4} />
+        </div>
+      </LangProvider>
+    )
 
   if (screen === 'promo')
     return (

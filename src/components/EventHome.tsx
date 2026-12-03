@@ -95,6 +95,7 @@ export default function EventHome({
   onDeploy,
   onPromo,
   onOpenEvent,
+  onR4,
 }: {
   lang: Lang
   onSetLang: (l: Lang) => void
@@ -102,6 +103,7 @@ export default function EventHome({
   onDeploy: () => void
   onPromo: () => void
   onOpenEvent: (id: EventId) => void
+  onR4?: () => void
 }) {
   const t = useT()
 
@@ -142,6 +144,21 @@ export default function EventHome({
           </h1>
           <p className="mt-0.5 text-sm text-slate-400">{t('home.sub')}</p>
         </div>
+        {/* R4 Management — the staff page, reachable from the top of the hub */}
+        {onR4 && (
+          <button
+            onClick={onR4}
+            title={t('r4.homeSub')}
+            className="flex shrink-0 items-center gap-1.5 rounded-xl border border-white/15 bg-white/[0.05] px-2.5 py-2 text-[12.5px] font-semibold text-slate-100 transition-colors hover:border-amber-400/50 hover:bg-white/10 active:scale-[0.97]"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" className="h-4 w-4 text-amber-300" aria-hidden="true">
+              <circle cx="9" cy="8" r="3.2" />
+              <path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5" strokeLinecap="round" />
+              <path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14.3c1.7.6 2.8 2.2 3 4.7" strokeLinecap="round" />
+            </svg>
+            {t('r4.title')}
+          </button>
+        )}
       </div>
 
       {/* language — its own full-width row so nobody has to hunt for it */}

@@ -9,3 +9,7 @@ heros/
 
 # Raw source screenshots — originals of the webp assets in src/assets/events/
 source-images/
+
+# R4 Management — local data JSON (dev) and the edit PIN file (r4-pin.local, covered by *.local)
+/data/r4.json
+/data/r4.json.tmp
