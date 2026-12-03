@@ -1,0 +1,731 @@
+{
+  "revision": 1,
+  "updatedAt": "2026-12-03T09:53:51.715Z",
+  "members": [
+    {
+      "id": "r4_mx7dlycnsuxks",
+      "nickname": "Zhapa",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dm14q3ihl0",
+      "nickname": "Eirene",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dm51s1qavd",
+      "nickname": "Lady Uthred",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dm8r7imn2b",
+      "nickname": "Droobie",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dmcr708zk6",
+      "nickname": "Willian105",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dmequlwpp4",
+      "nickname": "Gray",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dmgw2o7s0i",
+      "nickname": "Prince",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dmsrf83py5",
+      "nickname": "Morillio",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dmxlnhwqc4",
+      "nickname": "Sweetie",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dn1jhkjbl9",
+      "nickname": "JSP",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dn8wod9hy0",
+      "nickname": "Ares",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dniwdq522c",
+      "nickname": "Dark Knight",
+      "isActive": true
+    },
+    {
+      "id": "r4_mx7dnqkglxw7g",
+      "nickname": "Rockramy",
+      "isActive": true
+    }
+  ],
+  "duties": [
+    {
+      "id": "bt1",
+      "code": "BT1",
+      "name": {
+        "en": "Bear Trap 1",
+        "ko": "곰 덫 1",
+        "es": "Trampa de oso 1"
+      },
+      "responsibilities": {
+        "en": "Book and confirm the event, explain the rally rules, manage participation",
+        "ko": "예약·개최 확인, 집결 규칙 안내, 참여 관리",
+        "es": "Reservar y confirmar el evento, explicar las reglas de rally, gestionar la participación"
+      },
+      "cycle": {
+        "en": "Every 2 days",
+        "ko": "2일",
+        "es": "Cada 2 días"
+      },
+      "maxSubs": 2,
+      "sortOrder": 0,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "bt2",
+      "code": "BT2",
+      "name": {
+        "en": "Bear Trap 2",
+        "ko": "곰 덫 2",
+        "es": "Trampa de oso 2"
+      },
+      "responsibilities": {
+        "en": "Book and confirm the event, explain the rally rules, manage participation",
+        "ko": "예약·개최 확인, 집결 규칙 안내, 참여 관리",
+        "es": "Reservar y confirmar el evento, explicar las reglas de rally, gestionar la participación"
+      },
+      "cycle": {
+        "en": "Every 2 days",
+        "ko": "2일",
+        "es": "Cada 2 días"
+      },
+      "maxSubs": 2,
+      "sortOrder": 1,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "viking",
+      "code": "Viking",
+      "name": {
+        "en": "Viking Vengeance",
+        "ko": "바이킹의 약탈",
+        "es": "Venganza vikinga"
+      },
+      "responsibilities": {
+        "en": "Start time and difficulty, reinforcement troops, HQ rounds",
+        "ko": "개최 시간·난이도, 지원 병력, HQ 라운드 운영",
+        "es": "Horario y dificultad, tropas de refuerzo, rondas del cuartel general"
+      },
+      "cycle": {
+        "en": "Every 2 weeks",
+        "ko": "2주",
+        "es": "Cada 2 semanas"
+      },
+      "sortOrder": 2,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "ac",
+      "code": "AC",
+      "name": {
+        "en": "Alliance Championship",
+        "ko": "연맹 챔피언십",
+        "es": "Campeonato de alianza"
+      },
+      "responsibilities": {
+        "en": "Push registration, manage the lineup and troop placement",
+        "ko": "등록 독려, 라인업 및 병력 배치 관리",
+        "es": "Impulsar la inscripción, gestionar la alineación y la colocación de tropas"
+      },
+      "cycle": {
+        "en": "Weekly",
+        "ko": "매주",
+        "es": "Semanal"
+      },
+      "sortOrder": 3,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "legion1",
+      "code": "L1",
+      "name": {
+        "en": "Legion 1",
+        "ko": "1군단",
+        "es": "Legión 1"
+      },
+      "detail": {
+        "en": "Swordland Showdown · Tri-Alliance Clash",
+        "ko": "성검 쟁탈 · 삼대 연맹전",
+        "es": "Tierra de Espadas · Choque de Tres Alianzas"
+      },
+      "responsibilities": {
+        "en": "Swordland Showdown and Tri-Alliance Clash. Registration: time vote, register starters and subs · Battle: build the legion and run the fight",
+        "ko": "성검 쟁탈 · 삼대 연맹전 공통. 등록: 시간 투표, 주전·후보 등록 · 전투: 군단 편성 및 전투 운영",
+        "es": "Tierra de Espadas y Choque de Tres Alianzas. Inscripción: votación de horario, titulares y suplentes · Batalla: formar la legión y dirigir el combate"
+      },
+      "cycle": {
+        "en": "Swordland every 2 weeks · Tri-Alliance about every 4 weeks",
+        "ko": "성검 2주 · 삼대 연맹전 약 4주",
+        "es": "Tierra de Espadas cada 2 semanas · Tres Alianzas aprox. cada 4 semanas"
+      },
+      "split": true,
+      "sortOrder": 4,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "legion2",
+      "code": "L2",
+      "name": {
+        "en": "Legion 2",
+        "ko": "2군단",
+        "es": "Legión 2"
+      },
+      "detail": {
+        "en": "Swordland Showdown · Tri-Alliance Clash",
+        "ko": "성검 쟁탈 · 삼대 연맹전",
+        "es": "Tierra de Espadas · Choque de Tres Alianzas"
+      },
+      "responsibilities": {
+        "en": "Swordland Showdown and Tri-Alliance Clash. Registration: time vote, register starters and subs · Battle: build the legion and run the fight",
+        "ko": "성검 쟁탈 · 삼대 연맹전 공통. 등록: 시간 투표, 주전·후보 등록 · 전투: 군단 편성 및 전투 운영",
+        "es": "Tierra de Espadas y Choque de Tres Alianzas. Inscripción: votación de horario, titulares y suplentes · Batalla: formar la legión y dirigir el combate"
+      },
+      "cycle": {
+        "en": "Swordland every 2 weeks · Tri-Alliance about every 4 weeks",
+        "ko": "성검 2주 · 삼대 연맹전 약 4주",
+        "es": "Tierra de Espadas cada 2 semanas · Tres Alianzas aprox. cada 4 semanas"
+      },
+      "split": true,
+      "sortOrder": 5,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "am",
+      "code": "AM",
+      "name": {
+        "en": "Alliance Mobilization",
+        "ko": "연맹 총동원",
+        "es": "Movilización de alianza"
+      },
+      "responsibilities": {
+        "en": "Manage shared missions, check score and participation",
+        "ko": "공용 미션 관리, 점수 및 참여율 확인",
+        "es": "Gestionar misiones compartidas, revisar puntaje y participación"
+      },
+      "cycle": {
+        "en": "About every 4 weeks",
+        "ko": "약 4주",
+        "es": "Aprox. cada 4 semanas"
+      },
+      "sortOrder": 6,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "ab",
+      "code": "AB",
+      "name": {
+        "en": "Alliance Brawl",
+        "ko": "연맹 결투",
+        "es": "Combate de Alianzas"
+      },
+      "responsibilities": {
+        "en": "Daily score tracking, push participation, watch the opponent’s score",
+        "ko": "일차별 점수 관리, 참여 독려, 상대 점수 확인",
+        "es": "Seguimiento diario del puntaje, impulsar la participación, vigilar el puntaje rival"
+      },
+      "cycle": {
+        "en": "About every 4 weeks",
+        "ko": "약 4주",
+        "es": "Aprox. cada 4 semanas"
+      },
+      "sortOrder": 7,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "cesare",
+      "code": "Cesare",
+      "name": {
+        "en": "Cesare's Fury",
+        "ko": "체사레 정벌",
+        "es": "Furia de Cesare"
+      },
+      "responsibilities": {
+        "en": "Summon and open the boss, manage rallies and participation",
+        "ko": "보스 소환·개최, 집결 및 참여 관리",
+        "es": "Invocar y abrir el jefe, gestionar rallies y participación"
+      },
+      "cycle": {
+        "en": "Each season",
+        "ko": "시즌별",
+        "es": "Por temporada"
+      },
+      "sortOrder": 8,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "sanctuary_fortress",
+      "code": "S/F",
+      "name": {
+        "en": "Sanctuary / Fortress",
+        "ko": "유적·성채 쟁탈",
+        "es": "Santuario / Fortaleza"
+      },
+      "responsibilities": {
+        "en": "Check capture rights and schedule, sign-up and entry notices",
+        "ko": "점령권·일정 확인, 신청 및 참가 공지",
+        "es": "Revisar derechos de captura y calendario, avisos de inscripción y participación"
+      },
+      "cycle": {
+        "en": "Each round",
+        "ko": "회차별",
+        "es": "Por ronda"
+      },
+      "sortOrder": 9,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "outpost",
+      "code": "Outpost",
+      "name": {
+        "en": "Outpost Battle",
+        "ko": "거점 쟁탈",
+        "es": "Batalla de puestos"
+      },
+      "responsibilities": {
+        "en": "Check the schedule, entry notices, run the battle",
+        "ko": "일정 확인, 참가 공지, 전투 운영",
+        "es": "Revisar el calendario, avisos de participación, dirigir la batalla"
+      },
+      "cycle": {
+        "en": "By kingdom progress",
+        "ko": "왕국 진행도별",
+        "es": "Según el progreso del reino"
+      },
+      "sortOrder": 10,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "castle",
+      "code": "Castle",
+      "name": {
+        "en": "Castle Battle",
+        "ko": "캐슬 전투",
+        "es": "Batalla del castillo"
+      },
+      "responsibilities": {
+        "en": "Check the schedule, entry notices, run the battle",
+        "ko": "일정 확인, 참가 공지, 전투 운영",
+        "es": "Revisar el calendario, avisos de participación, dirigir la batalla"
+      },
+      "cycle": {
+        "en": "Every 2 weeks",
+        "ko": "2주 단위",
+        "es": "Cada 2 semanas"
+      },
+      "sortOrder": 11,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "kvk_prep",
+      "code": "KvK Prep",
+      "name": {
+        "en": "KvK Preparation",
+        "ko": "최강 왕국 준비전",
+        "es": "KvK: Preparación"
+      },
+      "responsibilities": {
+        "en": "Daily task notices, score tracking, push participation",
+        "ko": "일차별 과제 안내, 점수 확인, 참여 독려",
+        "es": "Avisos de tareas diarias, seguimiento del puntaje, impulsar la participación"
+      },
+      "cycle": {
+        "en": "About every 4 weeks",
+        "ko": "약 4주",
+        "es": "Aprox. cada 4 semanas"
+      },
+      "sortOrder": 12,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "kvk_battle",
+      "code": "KvK Battle",
+      "name": {
+        "en": "KvK Battle",
+        "ko": "최강 왕국 전투",
+        "es": "KvK: Batalla"
+      },
+      "responsibilities": {
+        "en": "Battle schedule and targets, manage participation",
+        "ko": "전투 일정·목표 공지, 참여 관리",
+        "es": "Calendario y objetivos de batalla, gestionar la participación"
+      },
+      "cycle": {
+        "en": "About every 4 weeks",
+        "ko": "약 4주",
+        "es": "Aprox. cada 4 semanas"
+      },
+      "sortOrder": 13,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "nap",
+      "code": "NAP",
+      "name": {
+        "en": "NAP (Non-Aggression Pact)",
+        "ko": "NAP (불가침 협정)",
+        "es": "PNA (pacto de no agresión)"
+      },
+      "responsibilities": {
+        "en": "Talk with other alliances, keep the NAP terms and handle violations",
+        "ko": "타 연맹과 소통, 불가침 조건 관리 및 위반 대응",
+        "es": "Hablar con otras alianzas, mantener los términos del pacto y gestionar violaciones"
+      },
+      "maxSubs": 2,
+      "sortOrder": 14,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "special_events",
+      "code": "Special",
+      "name": {
+        "en": "Special Events",
+        "ko": "특별 이벤트",
+        "es": "Eventos especiales"
+      },
+      "responsibilities": {
+        "en": "Check one-off special events, announce and run them",
+        "ko": "비정기 특별 이벤트 확인, 공지 및 운영",
+        "es": "Revisar eventos especiales puntuales, anunciarlos y dirigirlos"
+      },
+      "sortOrder": 15,
+      "isActive": true,
+      "seed": true
+    },
+    {
+      "id": "group_messages",
+      "code": "Notice",
+      "name": {
+        "en": "Group Messages (Info)",
+        "ko": "단체 메시지 (정보)",
+        "es": "Mensajes grupales (info)"
+      },
+      "responsibilities": {
+        "en": "Send an alliance-wide message the day before events that need a heads-up",
+        "ko": "하루 전날 알림이 필요한 이벤트를 단체 메시지로 안내",
+        "es": "Enviar un mensaje a toda la alianza el día antes de los eventos que lo necesitan"
+      },
+      "detail": {
+        "en": "e.g. Golden Glaives, ALL OUT",
+        "ko": "예: Golden Glaives(황금과 검), ALL OUT",
+        "es": "p. ej. Golden Glaives, ALL OUT"
+      },
+      "cycle": {
+        "en": "The day before each event",
+        "ko": "이벤트 하루 전날",
+        "es": "El día antes de cada evento"
+      },
+      "sortOrder": 16,
+      "isActive": true,
+      "seed": true
+    }
+  ],
+  "assignments": [
+    {
+      "dutyId": "bt1",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "bt2",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "viking",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "ac",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "legion1",
+      "track": "register",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "legion1",
+      "track": "battle",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "legion2",
+      "track": "register",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "legion2",
+      "track": "battle",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "am",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "ab",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "cesare",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "sanctuary_fortress",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "outpost",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "castle",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "kvk_prep",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "kvk_battle",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "nap",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "special_events",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    },
+    {
+      "dutyId": "group_messages",
+      "track": "all",
+      "mainR4Id": null,
+      "subR4Ids": []
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg_all_out",
+      "group": "event",
+      "title": {
+        "en": "ALL OUT"
+      },
+      "timing": {
+        "en": "The day before"
+      },
+      "example": true,
+      "body": {
+        "en": "📢 [Tomorrow] ALL OUT\n⏰ Start: [time] (UTC)\n✅ [what to prepare]\nPlease be online on time. Thank you!"
+      },
+      "sortOrder": 0
+    },
+    {
+      "id": "msg_golden_glaives",
+      "group": "event",
+      "title": {
+        "en": "Golden Glaives"
+      },
+      "timing": {
+        "en": "The day before"
+      },
+      "example": true,
+      "body": {
+        "en": "📢 [Tomorrow] Golden Glaives\n⏰ Start: [time] (UTC)\n✅ [what to prepare]\nPlease be online on time. Thank you!"
+      },
+      "sortOrder": 1
+    },
+    {
+      "id": "msg_viking",
+      "group": "event",
+      "title": {
+        "en": "Viking Vengeance"
+      },
+      "timing": {
+        "en": "The day before"
+      },
+      "dutyId": "viking",
+      "example": true,
+      "body": {
+        "en": "📢 [Tomorrow] Viking Vengeance\n⏰ Start: [time] (UTC)\n✅ [what to prepare]\nPlease be online on time. Thank you!"
+      },
+      "sortOrder": 2
+    },
+    {
+      "id": "msg_swordland",
+      "group": "event",
+      "title": {
+        "en": "Swordland Showdown"
+      },
+      "timing": {
+        "en": "The day before"
+      },
+      "example": true,
+      "body": {
+        "en": "📢 [Tomorrow] Swordland Showdown\n⏰ Start: [time] (UTC)\n✅ [what to prepare]\nPlease be online on time. Thank you!"
+      },
+      "sortOrder": 3
+    },
+    {
+      "id": "msg_tri_alliance",
+      "group": "event",
+      "title": {
+        "en": "Tri-Alliance Clash"
+      },
+      "timing": {
+        "en": "The day before"
+      },
+      "example": true,
+      "body": {
+        "en": "📢 [Tomorrow] Tri-Alliance Clash\n⏰ Start: [time] (UTC)\n✅ [what to prepare]\nPlease be online on time. Thank you!"
+      },
+      "sortOrder": 4
+    },
+    {
+      "id": "kvk_prep_d1",
+      "group": "kvk",
+      "title": {
+        "en": "KvK Prep · Day 1"
+      },
+      "timing": {
+        "en": "When Day 1 starts"
+      },
+      "dutyId": "kvk_prep",
+      "example": true,
+      "body": {
+        "en": "⚔️ KvK Prep — Day 1\n🎯 Today's points: [items]\n💡 Save your [speedups / items] for today.\nEvery point counts for the kingdom!"
+      },
+      "sortOrder": 5
+    },
+    {
+      "id": "kvk_prep_d2",
+      "group": "kvk",
+      "title": {
+        "en": "KvK Prep · Day 2"
+      },
+      "timing": {
+        "en": "When Day 2 starts"
+      },
+      "dutyId": "kvk_prep",
+      "example": true,
+      "body": {
+        "en": "⚔️ KvK Prep — Day 2\n🎯 Today's points: [items]\n💡 Save your [speedups / items] for today.\nEvery point counts for the kingdom!"
+      },
+      "sortOrder": 6
+    },
+    {
+      "id": "kvk_prep_d3",
+      "group": "kvk",
+      "title": {
+        "en": "KvK Prep · Day 3"
+      },
+      "timing": {
+        "en": "When Day 3 starts"
+      },
+      "dutyId": "kvk_prep",
+      "example": true,
+      "body": {
+        "en": "⚔️ KvK Prep — Day 3\n🎯 Today's points: [items]\n💡 Save your [speedups / items] for today.\nEvery point counts for the kingdom!"
+      },
+      "sortOrder": 7
+    },
+    {
+      "id": "kvk_prep_d4",
+      "group": "kvk",
+      "title": {
+        "en": "KvK Prep · Day 4"
+      },
+      "timing": {
+        "en": "When Day 4 starts"
+      },
+      "dutyId": "kvk_prep",
+      "example": true,
+      "body": {
+        "en": "⚔️ KvK Prep — Day 4\n🎯 Today's points: [items]\n💡 Save your [speedups / items] for today.\nEvery point counts for the kingdom!"
+      },
+      "sortOrder": 8
+    },
+    {
+      "id": "kvk_prep_d5",
+      "group": "kvk",
+      "title": {
+        "en": "KvK Prep · Day 5"
+      },
+      "timing": {
+        "en": "When Day 5 starts"
+      },
+      "dutyId": "kvk_prep",
+      "example": true,
+      "body": {
+        "en": "⚔️ KvK Prep — Day 5\n🎯 Today's points: [items]\n💡 Save your [speedups / items] for today.\nEvery point counts for the kingdom!"
+      },
+      "sortOrder": 9
+    }
+  ]
+}
