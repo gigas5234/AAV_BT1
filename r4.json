@@ -1,6 +1,6 @@
 {
-  "revision": 3,
-  "updatedAt": "2026-12-03T13:15:31.191Z",
+  "revision": 4,
+  "updatedAt": "2026-12-03T13:46:06.218Z",
   "members": [
     {
       "id": "r4_mx7dlycnsuxks",
@@ -367,7 +367,14 @@
       },
       "sortOrder": 12,
       "isActive": true,
-      "seed": true
+      "seed": true,
+      "notes": [
+        {
+          "id": "note_mx7ldy73agao4",
+          "text": "👑 KVK Prep Guide 👑\n １   ２　３    ４    ５ \n🆗｜✅｜🚫｜🚫｜🆗｜ 🆗｜✅｜🚫｜🚫｜🆗｜Gold Dust 🚫｜✅｜✅｜🚫｜🚫｜Hero shard 🆗｜✅｜🚫｜🚫｜🆗｜ building 🚫｜⚠｜⚠｜✅｜🆗｜ troop 🆗｜✅｜🚫｜🚫｜🆗｜ research 🆗｜✅｜🚫｜🚫｜🆗｜M-Learn\n🚫｜✅｜🆗｜🚫｜🚫｜M-Emblem 🚫｜✅｜🆗｜🚫｜🚫｜M-Manuscript \n🚫｜✅｜✅｜🚫｜🚫｜Roulette ⚠｜✅｜⚠｜✅｜✅｜Gathering ✅｜⚠｜✅｜⚠｜✅｜Intel 🚫｜🚫｜✅｜🚫｜✅｜Pets advance 🆗｜🚫｜✅｜✅｜🚫｜Charms 🚫｜🚫｜🚫｜🚫｜✅｜Gear 🚫｜🚫｜🚫｜🆗｜✅｜Widget \n🚫｜🚫｜🚫｜🆗｜✅｜Mithril 🚫｜🚫｜🚫｜🆗｜✅｜\n\n✅ best day\n🆗 okay, not optimal\n🚫 do not use materials\n⚠ Set up for next day",
+          "createdAt": "2026-12-03T13:30:13.215Z"
+        }
+      ]
     },
     {
       "id": "kvk_battle",
