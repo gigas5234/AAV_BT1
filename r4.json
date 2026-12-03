@@ -1,6 +1,6 @@
 {
-  "revision": 5,
-  "updatedAt": "2026-12-03T14:00:14.639Z",
+  "revision": 6,
+  "updatedAt": "2026-12-03T14:06:23.082Z",
   "members": [
     {
       "id": "r4_mx7dlycnsuxks",
@@ -157,7 +157,8 @@
       },
       "sortOrder": 3,
       "isActive": true,
-      "seed": true
+      "seed": true,
+      "maxSubs": 2
     },
     {
       "id": "legion1",
@@ -463,24 +464,6 @@
   ],
   "assignments": [
     {
-      "dutyId": "bt2",
-      "track": "all",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
-      "dutyId": "viking",
-      "track": "all",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
-      "dutyId": "ac",
-      "track": "all",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
       "dutyId": "legion1",
       "track": "register",
       "mainR4Id": null,
@@ -501,12 +484,6 @@
     {
       "dutyId": "legion2",
       "track": "battle",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
-      "dutyId": "am",
-      "track": "all",
       "mainR4Id": null,
       "subR4Ids": []
     },
@@ -553,12 +530,6 @@
       "subR4Ids": []
     },
     {
-      "dutyId": "nap",
-      "track": "all",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
       "dutyId": "special_events",
       "track": "all",
       "mainR4Id": null,
@@ -580,6 +551,52 @@
       "mainR4Id": "r4_mx7dm51s1qavd",
       "subR4Ids": [],
       "updatedAt": "2026-12-03T13:15:15.678Z"
+    },
+    {
+      "dutyId": "nap",
+      "track": "all",
+      "mainR4Id": "r4_mx7dm14q3ihl0",
+      "subR4Ids": [
+        "r4_mx7dmequlwpp4",
+        "r4_mx7dm51s1qavd"
+      ],
+      "updatedAt": "2026-12-03T14:03:36.628Z"
+    },
+    {
+      "dutyId": "ac",
+      "track": "all",
+      "mainR4Id": "r4_mx7dmgw2o7s0i",
+      "subR4Ids": [
+        "r4_mx7dn8wod9hy0",
+        "r4_mx7dniwdq522c"
+      ],
+      "updatedAt": "2026-12-03T14:04:57.829Z"
+    },
+    {
+      "dutyId": "am",
+      "track": "all",
+      "mainR4Id": "r4_mx7dnqkglxw7g",
+      "subR4Ids": [
+        "r4_mx7dmsrf83py5"
+      ],
+      "updatedAt": "2026-12-03T14:05:33.294Z"
+    },
+    {
+      "dutyId": "bt2",
+      "track": "all",
+      "mainR4Id": "r4_mx7dn8wod9hy0",
+      "subR4Ids": [
+        "r4_mx7dmequlwpp4",
+        "r4_mx7dm51s1qavd"
+      ],
+      "updatedAt": "2026-12-03T14:06:10.070Z"
+    },
+    {
+      "dutyId": "viking",
+      "track": "all",
+      "mainR4Id": "r4_mx7dm14q3ihl0",
+      "subR4Ids": [],
+      "updatedAt": "2026-12-03T14:06:18.582Z"
     }
   ],
   "messages": [
