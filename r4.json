@@ -1,6 +1,6 @@
 {
-  "revision": 4,
-  "updatedAt": "2026-12-03T13:46:06.218Z",
+  "revision": 5,
+  "updatedAt": "2026-12-03T14:00:14.639Z",
   "members": [
     {
       "id": "r4_mx7dlycnsuxks",
@@ -717,11 +717,11 @@
         "en": "When Day 4 starts"
       },
       "dutyId": "kvk_prep",
-      "example": true,
       "body": {
-        "en": "⚔️ KvK Prep — Day 4\n🎯 Today's points: [items]\n💡 Save your [speedups / items] for today.\nEvery point counts for the kingdom!"
+        "en": "⚔️ KvK Prep — Day 4\n🎯 Today's points: \n✅ Train troops with speedups\n✅ Upgrade Charms\n✅ Gather resources (activate 600gems buff)\n•Use Bison - 00:00 and 23:00/before reset\n✅ Use Forgehammers\n✅ Use Hero Widgets\n✅ Use Mithril\n👑 King: Training bonus at UTC 00:00"
       },
-      "sortOrder": 8
+      "sortOrder": 8,
+      "updatedAt": "2026-12-03T14:00:11.038Z"
     },
     {
       "id": "kvk_prep_d5",
