@@ -1,6 +1,6 @@
 {
-  "revision": 1,
-  "updatedAt": "2026-12-03T09:53:51.715Z",
+  "revision": 2,
+  "updatedAt": "2026-12-03T10:19:57.617Z",
   "members": [
     {
       "id": "r4_mx7dlycnsuxks",
@@ -456,12 +456,6 @@
   ],
   "assignments": [
     {
-      "dutyId": "bt1",
-      "track": "all",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
       "dutyId": "bt2",
       "track": "all",
       "mainR4Id": null,
@@ -568,6 +562,16 @@
       "track": "all",
       "mainR4Id": null,
       "subR4Ids": []
+    },
+    {
+      "dutyId": "bt1",
+      "track": "all",
+      "mainR4Id": "r4_mx7dlycnsuxks",
+      "subR4Ids": [
+        "r4_mx7dmcr708zk6",
+        "r4_mx7dmgw2o7s0i"
+      ],
+      "updatedAt": "2026-12-03T10:19:54.139Z"
     }
   ],
   "messages": [
