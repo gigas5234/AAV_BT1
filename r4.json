@@ -1,6 +1,6 @@
 {
-  "revision": 6,
-  "updatedAt": "2026-12-03T14:06:23.082Z",
+  "revision": 7,
+  "updatedAt": "2026-12-03T14:08:32.752Z",
   "members": [
     {
       "id": "r4_mx7dlycnsuxks",
@@ -500,12 +500,6 @@
       "subR4Ids": []
     },
     {
-      "dutyId": "sanctuary_fortress",
-      "track": "all",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
       "dutyId": "outpost",
       "track": "all",
       "mainR4Id": null,
@@ -519,12 +513,6 @@
     },
     {
       "dutyId": "kvk_prep",
-      "track": "all",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
-      "dutyId": "kvk_battle",
       "track": "all",
       "mainR4Id": null,
       "subR4Ids": []
@@ -544,13 +532,6 @@
         "r4_mx7dmgw2o7s0i"
       ],
       "updatedAt": "2026-12-03T10:19:54.139Z"
-    },
-    {
-      "dutyId": "group_messages",
-      "track": "all",
-      "mainR4Id": "r4_mx7dm51s1qavd",
-      "subR4Ids": [],
-      "updatedAt": "2026-12-03T13:15:15.678Z"
     },
     {
       "dutyId": "nap",
@@ -597,6 +578,31 @@
       "mainR4Id": "r4_mx7dm14q3ihl0",
       "subR4Ids": [],
       "updatedAt": "2026-12-03T14:06:18.582Z"
+    },
+    {
+      "dutyId": "kvk_battle",
+      "track": "all",
+      "mainR4Id": "r4_mx7dm8r7imn2b",
+      "subR4Ids": [
+        "r4_mx7dlycnsuxks"
+      ],
+      "updatedAt": "2026-12-03T14:07:10.127Z"
+    },
+    {
+      "dutyId": "sanctuary_fortress",
+      "track": "all",
+      "mainR4Id": "r4_mx7dm14q3ihl0",
+      "subR4Ids": [],
+      "updatedAt": "2026-12-03T14:07:28.896Z"
+    },
+    {
+      "dutyId": "group_messages",
+      "track": "all",
+      "mainR4Id": "r4_mx7dm51s1qavd",
+      "subR4Ids": [
+        "r4_mx7dm14q3ihl0"
+      ],
+      "updatedAt": "2026-12-03T14:08:33.616Z"
     }
   ],
   "messages": [
