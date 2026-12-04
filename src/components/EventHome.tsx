@@ -12,6 +12,7 @@ import eternityImg from '../assets/events/eternity.webp'
 import governorImg from '../assets/events/governor.webp'
 import brawlImg from '../assets/events/brawl.webp'
 import triclashImg from '../assets/events/triclash.webp'
+import { KVK_ACCENT } from './KvkCastle'
 import { PROMO, PROMO_BANNER, PROMO_FACTS, PROMO_RESULT, PROMO_TEXT, promoLive } from '../data/promo'
 
 // Event artwork (banners). Events without art fall back to an accent gradient.
@@ -93,6 +94,7 @@ export default function EventHome({
   onSetLang,
   onBearTrap,
   onDeploy,
+  onKvkCastle,
   onPromo,
   onOpenEvent,
   onR4,
@@ -101,6 +103,7 @@ export default function EventHome({
   onSetLang: (l: Lang) => void
   onBearTrap: () => void
   onDeploy: () => void
+  onKvkCastle: () => void
   onPromo: () => void
   onOpenEvent: (id: EventId) => void
   onR4?: () => void
@@ -264,6 +267,34 @@ export default function EventHome({
             </svg>
           </span>
           <h3 className="text-[17px] font-bold text-white drop-shadow">{t('home.deploy')}</h3>
+          <span className="ml-auto flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-black/40 text-white ring-1 ring-white/20 transition-all group-hover:translate-x-0.5 group-hover:bg-white/25">
+            <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.4"><path d="M9 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" /></svg>
+          </span>
+        </div>
+      </button>
+
+      {/* KvK Castle Battle — strategy page; no art yet, so an accent gradient + picture hint */}
+      <button
+        onClick={onKvkCastle}
+        className="popin group relative mt-3 flex w-full cursor-pointer items-end overflow-hidden rounded-2xl border border-white/10 text-left transition-all duration-200 hover:-translate-y-0.5 hover:border-rose-400/50 hover:shadow-lg hover:shadow-black/30 active:scale-[0.98]"
+        style={{
+          animationDelay: '120ms',
+          aspectRatio: '5 / 2',
+          background: `radial-gradient(110% 130% at 84% 0%, ${KVK_ACCENT}55, rgba(11,18,32,0) 60%), linear-gradient(160deg, #1a2232, #0d1320)`,
+        }}
+      >
+        <ImgHint />
+        <span className="absolute left-2.5 top-2.5 z-10 rounded-full px-2.5 py-0.5 text-[10px] font-extrabold tracking-wide text-white shadow-md ring-1 ring-rose-200/40" style={{ background: KVK_ACCENT }}>
+          {t('home.kvkCastleBadge')}
+        </span>
+        <div className="relative z-10 flex w-full items-center gap-2.5 bg-gradient-to-t from-black/80 via-black/35 to-transparent p-3.5 pt-7">
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-black/55 ring-1 ring-white/15" style={{ color: KVK_ACCENT }}>
+            <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.9" aria-hidden="true">
+              <path d="M4 21V9h3V6h2v3h2V4h2v5h2V6h2v3h3v12z" strokeLinejoin="round" />
+              <path d="M10 21v-4a2 2 0 0 1 4 0v4" strokeLinejoin="round" />
+            </svg>
+          </span>
+          <h3 className="text-[17px] font-bold text-white drop-shadow">{t('home.kvkCastle')}</h3>
           <span className="ml-auto flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-black/40 text-white ring-1 ring-white/20 transition-all group-hover:translate-x-0.5 group-hover:bg-white/25">
             <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2.4"><path d="M9 6l6 6-6 6" strokeLinecap="round" strokeLinejoin="round" /></svg>
           </span>

@@ -39,6 +39,10 @@ const STR: Record<string, Entry> = {
   'tab.deploy': { en: 'Deploy', ko: '병력 시뮬', es: 'Despliegue' },
   'home.deploy': { en: 'Quick Slot Setup', ko: '퀵슬롯 병력 설정', es: 'Configurar formaciones' },
   'home.deployBadge': { en: 'SIMULATOR', ko: '시뮬레이터', es: 'SIMULADOR' },
+  'home.kvkCastle': { en: 'KvK Castle Battle', ko: 'KvK 캐슬전', es: 'Batalla del Castillo KvK' },
+  'home.kvkCastleBadge': { en: 'STRATEGY', ko: '전투 공략', es: 'ESTRATEGIA' },
+  'kvk.writing': { en: 'Being written — coming soon.', ko: '공략 작성 중입니다.', es: 'En preparación.' },
+  'kvk.imageSoon': { en: 'Picture coming soon', ko: '이미지 준비 중', es: 'Imagen próximamente' },
 
   // ── temporary event page (/event) ──
   'promo.badge': { en: 'EVENT', ko: '이벤트', es: 'EVENTO' },

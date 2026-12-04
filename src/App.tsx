@@ -10,6 +10,7 @@ import GuideTab from './components/GuideTab'
 import SlotsTab from './components/SlotsTab'
 import CalcTab from './components/CalcTab'
 import DeployTab from './components/DeployTab'
+import KvkCastle, { KVK_ACCENT } from './components/KvkCastle'
 import BearDiscussion from './components/BearDiscussion'
 import PromoPage from './components/PromoPage'
 import { PROMO_PATH, promoLive } from './data/promo'
@@ -121,6 +122,7 @@ export default function App() {
             onSetLang={setLang}
             onBearTrap={() => setScreen('beartrap')}
             onDeploy={() => setScreen('deploy')}
+            onKvkCastle={() => setScreen('kvkcastle')}
             onPromo={openPromo}
             onOpenEvent={openEvent}
             onR4={openR4}
@@ -162,6 +164,20 @@ export default function App() {
             <DeployTab />
           </main>
           <EventBottomBar items={[]} active="" accent={BEARTRAP_ACCENT} onSelect={() => {}} onHome={goHome} />
+        </div>
+      </LangProvider>
+    )
+  }
+
+  // KvK Castle Battle — strategy page, opened from the home list (under the simulator)
+  if (screen === 'kvkcastle') {
+    return (
+      <LangProvider lang={lang}>
+        <div key="kvkcastle" className="evententer relative mx-auto flex h-[100dvh] max-w-[480px] flex-col bg-[#0b1220]">
+          <main className="no-scrollbar flex-1 overflow-y-auto">
+            <KvkCastle />
+          </main>
+          <EventBottomBar items={[]} active="" accent={KVK_ACCENT} onSelect={() => {}} onHome={goHome} />
         </div>
       </LangProvider>
     )
