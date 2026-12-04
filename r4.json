@@ -1,6 +1,6 @@
 {
-  "revision": 7,
-  "updatedAt": "2026-12-03T14:08:32.752Z",
+  "revision": 8,
+  "updatedAt": "2026-12-04T11:59:26.730Z",
   "members": [
     {
       "id": "r4_mx7dlycnsuxks",
@@ -465,19 +465,7 @@
   "assignments": [
     {
       "dutyId": "legion1",
-      "track": "register",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
-      "dutyId": "legion1",
       "track": "battle",
-      "mainR4Id": null,
-      "subR4Ids": []
-    },
-    {
-      "dutyId": "legion2",
-      "track": "register",
       "mainR4Id": null,
       "subR4Ids": []
     },
@@ -603,6 +591,20 @@
         "r4_mx7dm14q3ihl0"
       ],
       "updatedAt": "2026-12-03T14:08:33.616Z"
+    },
+    {
+      "dutyId": "legion1",
+      "track": "register",
+      "mainR4Id": "r4_mx7dm14q3ihl0",
+      "subR4Ids": [],
+      "updatedAt": "2026-12-04T09:11:41.498Z"
+    },
+    {
+      "dutyId": "legion2",
+      "track": "register",
+      "mainR4Id": "r4_mx7dm51s1qavd",
+      "subR4Ids": [],
+      "updatedAt": "2026-12-04T11:59:30.458Z"
     }
   ],
   "messages": [
